@@ -1,6 +1,6 @@
 [package]
 name = "dev-tools"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Dev Tools - Manage Scala projects, Docker containers, and databases"
 authors = ["Your Name"]
